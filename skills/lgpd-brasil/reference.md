@@ -10,10 +10,10 @@ Referência rápida aos principais artigos da Lei 13.709/2018 para consulta quan
 - **Cap. IV** – Tratamento pelo poder público  
 - **Cap. V** – Transferência internacional  
 - **Cap. VI** – Agentes de tratamento (controlador, operador, encarregado)  
-- **Cap. VII** – Segurança e boas práticas  
-- **Cap. VIII** – Comunicação de incidentes  
-- **Cap. IX** – Autoridade nacional (ANPD)  
-- **Cap. X** – Sanções e processo administrativo  
+- **Cap. VII** – Da Segurança e das Boas Práticas (Arts. 46 a 51 — inclui comunicação de incidentes no Art. 48)  
+- **Cap. VIII** – Da Fiscalização (Arts. 52 a 54 — sanções administrativas)  
+- **Cap. IX** – Da ANPD e do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade (Arts. 55-A a 59)  
+- **Cap. X** – Disposições Finais e Transitórias (Arts. 60 a 65)  
 
 ## Artigos mais citados
 
