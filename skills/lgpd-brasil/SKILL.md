@@ -9,7 +9,7 @@ Skill para apoiar o entendimento e a aplicação da **Lei nº 13.709/2018** (LGP
 
 ## Visão geral
 
-- **Lei**: 13.709/2018 (LGPD). Vigência desde 14/08/2018; alterações pela Lei 13.853/2019 (ANPD).
+- **Lei**: 13.709/2018 (LGPD), sancionada em 14/08/2018 (publicada no DOU em 15/08/2018). Vigência escalonada (Art. 65): 28/12/2018 (estruturação da ANPD/CNPD), 18/09/2020 (vigência geral — Lei 14.058/2020) e 01/08/2021 (sanções administrativas, arts. 52 a 54 — Lei 14.010/2020); alterações relevantes pelas Leis 13.853/2019, 14.460/2022 e 15.352/2026.
 - **Objetivo**: Proteger direitos fundamentais de liberdade, privacidade e livre desenvolvimento da personalidade da pessoa natural.
 - **Âmbito**: Qualquer operação de tratamento de dados pessoais, em qualquer meio, por pessoa natural ou jurídica (pública ou privada), desde que:
   - a operação ocorra no território nacional; ou
