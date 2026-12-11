@@ -35,7 +35,8 @@ Referência rápida aos principais artigos da Lei 13.709/2018 para consulta quan
 | Art. 15 | Término do tratamento |
 | Art. 16 | Conservação após término (ex.: obrigação legal, estudo com anonimização) |
 | Art. 18 | Direitos do titular (confirmação, acesso, correção, anonimização/bloqueio/eliminação, portabilidade, eliminação, informações, revogação, oposição, peticionamento à ANPD) |
-| Art. 46 | Encarregado (obrigação de indicar, canal de comunicação) |
+| Art. 41 | Encarregado pelo tratamento de dados pessoais (indicação, divulgação pública e atribuições) |
+| Art. 46 | Segurança e sigilo de dados (medidas técnicas e administrativas) |
 
 ## Lei e ANPD
 
